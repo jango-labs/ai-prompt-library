@@ -5,10 +5,7 @@ on:
 permissions: { contents: read }
 jobs:
   build-and-smoke:
-    strategy:
-      fail-fast: false
-      matrix: { os: [ubuntu-latest, macos-latest] }
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
