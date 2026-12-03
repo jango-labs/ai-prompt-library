@@ -2,7 +2,7 @@
 
 Versioning follows [Semantic Versioning](https://semver.org/).
 
-## [1.0.0-rc.1] — Release candidate (first public edition, unreleased)
+## [1.0.0-rc.1] — Release candidate (first public edition)
 
 ### Included
 - Local prompt library with SQLite storage, migrations and automatic backups.
