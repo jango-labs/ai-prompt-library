@@ -1,0 +1,14 @@
+# Temporary probe (not to be merged): which GitHub-hosted macOS images pick up jobs for this organization.
+name: macOS runner probe
+on: pull_request
+permissions: { contents: read }
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        image: [macos-15, macos-26, macos-15-intel, macos-26-intel]
+    runs-on: ${{ matrix.image }}
+    timeout-minutes: 5
+    steps:
+      - run: sw_vers && uname -m && sysctl -n hw.ncpu
