@@ -2,6 +2,14 @@
 
 Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.0] — Stable
+
+- First stable release. No functional changes since 1.0.0-rc.1.
+- Fixed: `npm run typecheck` failed on a fresh clone (Next.js route types are generated at build time); it now runs `next typegen` first.
+- Declared package version aligned with the release version.
+- CI: pull-request checks run on Linux; the macOS workflow runs on demand. Grouped dependency updates; repository rulesets protect `main` and release tags.
+- Clean-install validation from a fresh clone on macOS (see README → Maturity).
+
 ## [1.0.0-rc.1] — Release candidate (first public edition)
 
 ### Included

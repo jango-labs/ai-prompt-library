@@ -24,3 +24,8 @@ The port and host are set in `package.json` scripts (`127.0.0.1:3000`).
 ## Backup and restore
 
 See [docs/USER_GUIDE.md](docs/USER_GUIDE.md#export--backup).
+
+## Validated installation
+
+- **Platforms:** macOS 26 (verified; operational platform) and Linux (build and smoke tests in CI on every pull request). Windows: not verified.
+- **Last validated:** 2026-12-04, fresh clone on macOS: `npm ci`, lint, type-check, production build, 8/8 smoke checks. Linux CI on every pull request.
