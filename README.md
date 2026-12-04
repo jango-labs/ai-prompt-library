@@ -2,13 +2,26 @@
 
 **A private, local prompt manager: keep the prompts that work, find them in seconds with forgiving search, and copy them straight into Claude, ChatGPT or Gemini — with no cloud, no account and no tracking.**
 
-![Status: Release candidate](https://img.shields.io/badge/status-release%20candidate-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Smoke checks: 8 passing](https://img.shields.io/badge/smoke%20checks-8%20passing-brightgreen)
+![operational: in daily use](https://img.shields.io/badge/operational-in%20daily%20use-2f6f9f) ![public release: 1.0.0 stable](https://img.shields.io/badge/public%20release-1.0.0%20stable-1f6feb) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Smoke checks: 8 passing](https://img.shields.io/badge/smoke%20checks-8%20passing-brightgreen)
 
 ![AI Prompt Library — browse view (dark theme)](docs/screenshots/oracle-browse-1440.png)
 
 > Screenshots show the six example prompts that ship with the app plus sample entries.
 
 ---
+
+## Maturity
+
+| Aspect | Assessment |
+|---|---|
+| **Operational maturity** | **Operational, in daily use** since October 2026. Runs continuously as a background service on the author's Mac (uninterrupted since 2026-11-12 at assessment) with scheduled backups. |
+| **Public edition** | **Full application:** the same code as the author's installation, plus the fixes listed in the changelog. |
+| **Public release** | **1.0.0, stable.** |
+| **Supported platforms** | macOS 26 (verified; operational platform) and Linux (build and smoke tests in CI on every pull request). Windows: not verified. |
+| **Validation** | 2026-12-04, fresh clone on macOS: `npm ci`, lint, type-check, production build, 8/8 smoke checks. Linux CI on every pull request. |
+| **Known limits** | Single user, local only (binds to 127.0.0.1). `better-sqlite3` needs a prebuilt binary or build tools. |
+
+Operational maturity describes the author's own installation; public release maturity describes this repository.
 
 ## Executive overview
 
